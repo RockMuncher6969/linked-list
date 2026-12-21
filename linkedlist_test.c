@@ -2,7 +2,7 @@
 #include <assert.h>
 #include "linkedlist.h"
 
-int main() {
+int main(void) {
     linkedlist_t* ll = linkedlist_init();
     assert(ll->head == NULL);
     assert(ll->tail == NULL);
